@@ -1,0 +1,91 @@
+/* h1 {
+    color: goldenrod;
+}
+
+#display {
+    width:100px;
+    height:100px;
+
+    border: solid;
+} */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #1e272e;
+    color: white;
+}
+
+/* Heading */
+h1 {
+    font-size: 40px;
+    color: goldenrod;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+/* Button */
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    background-color: #0984e3;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 25px;
+}
+
+button:hover {
+    background-color: #00b894;
+}
+
+/* Color Code */
+#color-unit {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    padding: 10px 25px;
+    background-color: #485460;
+    border-radius: 8px;
+}
+
+/* Color Display Box */
+#display {
+    width: 250px;
+    height: 250px;
+    border: 4px solid white;
+    border-radius: 15px;
+    background-color: white;
+    margin-bottom: 20px;
+}
+
+/* Image */
+img {
+    width: 100px;
+    height: 100px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    #display {
+        width: 200px;
+        height: 200px;
+    }
+}
